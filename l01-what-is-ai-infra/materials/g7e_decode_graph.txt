@@ -1,0 +1,4 @@
+B=1 prefill+1步 90.0 ms, 整批 3093.8 ms, 每个 decode 步 11.78 ms, decode 吞吐 85 token/s
+B=4 prefill+1步 344.7 ms, 整批 3473.0 ms, 每个 decode 步 12.27 ms, decode 吞吐 326 token/s
+B=16 prefill+1步 1354.4 ms, 整批 5161.5 ms, 每个 decode 步 14.93 ms, decode 吞吐 1072 token/s
+B=64 prefill+1步 5416.2 ms, 整批 12100.1 ms, 每个 decode 步 26.21 ms, decode 吞吐 2442 token/s

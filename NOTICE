@@ -1,0 +1,11 @@
+AI Infra 精讲 · 配套教材
+Copyright 2026 竹二木
+
+本作品改编自：
+  李博杰，《深入理解 AI Infra：量化分析与系统设计》
+  https://github.com/bojieli/ai-infra-book
+  Licensed under the Apache License, Version 2.0
+
+改动说明：按课程顺序重新组织内容，补充逐步推导和算例，加入 AWS Trainium 的对照内容，
+以及讲师在 EC2 g7e（GPU）和 trn2（Trainium2）实例上的实测数据与脚本。
+每讲开头和该讲的 SOURCES.md 写明了对应原书的章节。
