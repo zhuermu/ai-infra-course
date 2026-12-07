@@ -259,7 +259,7 @@ $$
 
 ### 4.2 Trainium 是什么
 
-Trainium 是 AWS 自己设计的 AI 加速芯片，用在 EC2 的 Trn 系列实例上。到现在一共公布了三代（官方数字，出处见 [`SOURCES.md`](SOURCES.md)）：
+Trainium 是 AWS 自己设计的 AI 加速芯片，用在 EC2 的 Trn 系列实例上。官方已经公布到第四代，其中前三代已经上市。已上市三代的官方数字如下（出处见 [`SOURCES.md`](SOURCES.md)）：
 
 | | Trainium | Trainium2 | Trainium3 |
 |---|---|---|---|
@@ -271,9 +271,11 @@ Trainium 是 AWS 自己设计的 AI 加速芯片，用在 EC2 的 Trn 系列实�
 | 片上存储 SBUF | 48 MiB | 224 MiB | 256 MiB |
 | 芯片间互联 | 384 GB/s | 1.28 TB/s | 2.56 TB/s |
 
-![Trainium 三代的官方参数](images/13-trainium-gens.jpg)
+![Trainium 已上市三代的官方参数](images/13-trainium-gens.jpg)
 
-*Trainium 三代的官方参数*
+*Trainium 已上市三代的官方参数*
+
+第四代 Trainium4 官方已经公布，产品页标为即将推出（Coming Soon），还没上市。官方只给了它相对 Trainium3 的倍数：MXFP4 算力 10 倍、MXFP8 算力 5 倍、BF16 算力 9 倍、显存容量 2 倍、显存带宽 5 倍，没有公布具体数值。本课的计算不用 Trainium4。
 
 从表里能看出一个设计选择：**Trainium3 的 BF16 峰值和 Trainium2 几乎一样（667 → 671），涨的是低精度算力（FP8 翻倍）、带宽（+70%）和容量（+50%）。** 第 6 节会算到，生成 token 时真正卡住的是带宽，这一代把投入放在了带宽和低精度上。精度格式（FP8、MXFP8）第 8 讲讲。
 

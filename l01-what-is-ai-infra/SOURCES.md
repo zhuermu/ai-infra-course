@@ -15,6 +15,7 @@
 - Trainium2：SBUF 224 MiB，DMA 3.5 TB/s，NeuronLink-v3 每芯片 1.28 TB/s，16 个 CC-Core。
 - Trainium3：SBUF 256 MiB，DMA 4.9 TB/s，NeuronLink-v4 每芯片 2.56 TB/s。
 - Trn3 UltraServer：最多 144 颗 Trainium3，20.7 TB HBM3e，706 TB/s，362 PFLOP MXFP8（aws.amazon.com/cn/ai/machine-learning/trainium/）。
+- Trainium4：产品页（aws.amazon.com/ai/machine-learning/trainium/，2026-12-07 查看）写明 Trainium 已到第四代，Trainium4 标为 Coming Soon。官方只给相对 Trainium3 的倍数：MXFP4 算力 10 倍、MXFP8 算力 5 倍、BF16 算力 9 倍、显存容量 2 倍、显存带宽 5 倍；未公布具体数值。
 - Trn2 实例 16 颗 Trainium2；Trn2 UltraServer 64 颗，通过 NeuronLink 连接（同上页面，以及 Trn2 发布博客 2024-12-03）。
 - G7e：最多 8 张 RTX PRO 6000 Server，每张 96 GB；官方称推理性能最高为 G6e 的 2.3 倍，显存 2 倍、显存带宽 1.85 倍（AWS 博客，2026-01-20）。
 
