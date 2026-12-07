@@ -1,0 +1,34 @@
+{
+ "env": {
+  "torch": "2.14.0+cu130",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "attn": "sdpa"
+ },
+ "prefill": [],
+ "decode_hf": [
+  {
+   "B": 1,
+   "S": 8192,
+   "event_sec": 0.0362285270690918,
+   "wall_sec": 0.035381268000003276,
+   "gpu_kernel_sec": 0.035143563599999636,
+   "n_kernels": 2548.0
+  },
+  {
+   "B": 16,
+   "S": 8192,
+   "event_sec": 0.13950814819335938,
+   "wall_sec": 0.1385217207999972,
+   "gpu_kernel_sec": 0.13899943799999973,
+   "n_kernels": 2692.0
+  },
+  {
+   "B": 1,
+   "S": 32768,
+   "event_sec": 0.0960833282470703,
+   "wall_sec": 0.0950772422,
+   "gpu_kernel_sec": 0.09491954940000012,
+   "n_kernels": 2548.0
+  }
+ ]
+}
